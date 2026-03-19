@@ -1,0 +1,16 @@
+# profiles.yml — Configured via environment variables
+# This file is mounted at runtime, NOT in the image
+
+streampulse:
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE') }}"
+      warehouse: "{{ env_var('DBT_WAREHOUSE', 'TRANSFORM_WH') }}"
+      schema: "{{ env_var('DBT_SCHEMA', 'ANALYTICS') }}"
+      role: "{{ env_var('DBT_ROLE', 'TRANSFORMER') }}"
+      threads: 4

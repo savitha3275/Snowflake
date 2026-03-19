@@ -1,0 +1,15 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN pip install --no-cache-dir dbt-snowflake
+
+COPY dbt_project.yml packages.yml ./
+RUN dbt deps
+
+COPY models/ models/
+COPY macros/ macros/
+COPY tests/ tests/
+COPY seeds/ seeds/
+
+ENTRYPOINT ["dbt"]

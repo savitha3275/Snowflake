@@ -1,0 +1,8 @@
+pandas==2.1.4                  # Data processing
+snowflake-connector-python    # Connect to Snowflake
+requests                      # Call REST API
+pyyaml                        # Read config files
+python-dotenv                 # Load .env variables
+structlog                     # Structured logging
+
+#These are dependencies needed for API extraction, transformation, logging, and Snowflake loading.

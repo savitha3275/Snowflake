@@ -1,0 +1,50 @@
+[0m14:17:45.544947 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE8A80EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE9BDF9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE9BDFED0>]}
+
+
+============================== 14:17:45.641000 | 8ab4dd8c-7ac9-4d59-91cc-246a58b895a0 ==============================
+[0m14:17:45.641000 [info ] [MainThread]: Running with dbt=1.11.6
+[0m14:17:45.644812 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Savithadevi\\.dbt', 'invocation_command': 'dbt init', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:18:00.424211 [debug] [MainThread]: Starter project path: C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\dbt\include\starter_project
+[0m14:18:00.529512 [info ] [MainThread]: 
+Your new dbt project "dbt_withdocker" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:18:00.532315 [info ] [MainThread]: Setting up your profile.
+[0m14:18:16.497153 [error] [MainThread]: Encountered an error:
+
+[0m14:18:16.616011 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\dbt\cli\main.py", line 483, in init
+    results = task.run()
+  File "C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\dbt\task\init.py", line 261, in setup_profile
+    adapter = self.ask_for_adapter_choice()
+  File "C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\dbt\task\init.py", line 242, in ask_for_adapter_choice
+    numeric_choice = click.prompt(prompt_msg, type=click.INT)
+  File "C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\click\termui.py", line 171, in prompt
+    value = prompt_func(prompt)
+  File "C:\Users\Savithadevi\AppData\Roaming\Python\Python313\site-packages\click\termui.py", line 154, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m14:18:16.620327 [debug] [MainThread]: Command `dbt init` failed at 14:18:16.619769 after 31.85 seconds
+[0m14:18:16.621566 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE9BF3BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CEAC75910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE9A5FCE0>]}
+[0m14:18:16.622719 [debug] [MainThread]: Flushing usage events
